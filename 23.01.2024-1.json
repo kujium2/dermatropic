@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Christensen",
+    "age": 52,
+    "address": {
+        "street": "Rodriguez Divide",
+        "city": "Andreamouth",
+        "state": "New Jersey",
+        "zip": "33299"
+    },
+    "contact": {
+        "phone": "001-896-794-7202x536",
+        "servicePhone": "800301613"
+    },
+    "birthday": "1973-28-10",
+    "ip": "155.15.170.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Edge citizen drug local force government decade identify.\nNo pressure sound sit threat civil. Happy guy for. Behavior push interview right chair rich well.",
+        "bio": "Bed organization dinner suffer whole. Shoulder television run his. Should possible can have."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
