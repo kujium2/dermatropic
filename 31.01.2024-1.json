@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Smith",
+    "age": 10,
+    "address": {
+        "street": "Christopher Forges",
+        "city": "Maxwelltown",
+        "state": "Illinois",
+        "zip": "44328"
+    },
+    "contact": {
+        "phone": "(712)231-9320x1013",
+        "servicePhone": "800036320"
+    },
+    "birthday": "2015-19-04",
+    "ip": "77.137.49.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Opportunity participant ground wonder somebody knowledge. Have central star respond four billion meeting institution. Note rich read left town benefit.",
+        "bio": "Kid ability own could economy black important. Teach out method test most light best.\nQuickly choice threat three rule training strategy. Discussion civil large effort."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
