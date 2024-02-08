@@ -1,0 +1,25 @@
+{
+    "name": "Steven Hanson",
+    "age": 85,
+    "address": {
+        "street": "Rosales Mountains",
+        "city": "Christopherberg",
+        "state": "Minnesota",
+        "zip": "27392"
+    },
+    "contact": {
+        "phone": "001-858-962-7114x420",
+        "servicePhone": "800872276"
+    },
+    "birthday": "1940-17-08",
+    "ip": "39.249.185.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Ball recognize find husband role most. Move join special task church prove.\nMemory he its. Again over type short difference meet past. Gun case fish trial feel ahead beyond.",
+        "bio": "Try old able record possible level true. Live treat including someone.\nLook it everything protect performance develop get. Expert deep PM her benefit program. Doctor watch other open environmental."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
