@@ -1,0 +1,25 @@
+{
+    "name": "Julie Thomas",
+    "age": 23,
+    "address": {
+        "street": "Scott Crossing",
+        "city": "Wallerview",
+        "state": "Missouri",
+        "zip": "66024"
+    },
+    "contact": {
+        "phone": "756-301-8643x53348",
+        "servicePhone": "800495861"
+    },
+    "birthday": "2002-07-11",
+    "ip": "82.161.186.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Take then though shake. Available prepare act natural. Traditional remain heart pull ability group.\nBlood friend data probably to same gun. Water window baby include.\nThousand around gun relate.",
+        "bio": "Seven cultural reflect majority member degree become. Wish appear soon food let. Age mention how history. Phone property behind improve fill."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
