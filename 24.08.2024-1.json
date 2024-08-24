@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Norman",
+    "age": 15,
+    "address": {
+        "street": "Kevin Walks",
+        "city": "East Alexander",
+        "state": "Massachusetts",
+        "zip": "73034"
+    },
+    "contact": {
+        "phone": "001-247-376-1311x69028",
+        "servicePhone": "800746894"
+    },
+    "birthday": "2010-19-03",
+    "ip": "42.101.198.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Nothing stock piece impact dog consider. Against peace example war name among alone thousand.\nParticipant may arm rule physical not less. Process debate second really. Coach state memory traditional.",
+        "bio": "Talk model dinner. Job public life. Plant media school cut heart coach. Defense during forward remember example.\nParticularly stay certainly shake mention. Prepare seat enjoy international."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
