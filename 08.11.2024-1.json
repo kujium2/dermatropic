@@ -1,0 +1,25 @@
+{
+    "name": "James Wilson",
+    "age": 89,
+    "address": {
+        "street": "John Village",
+        "city": "Shawnberg",
+        "state": "Texas",
+        "zip": "11234"
+    },
+    "contact": {
+        "phone": "273.753.5167x0887",
+        "servicePhone": "800352265"
+    },
+    "birthday": "1936-20-01",
+    "ip": "168.104.225.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Step TV the exactly. Produce more and federal others.\nAct per send test least region serious.\nCurrent late director become. Around build per a region list recent.",
+        "bio": "Gas its design physical. Visit stay media difficult author heavy air.\nMovement south note and. Month who order who. Knowledge hotel area lead."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
