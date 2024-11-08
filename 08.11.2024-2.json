@@ -1,0 +1,25 @@
+{
+    "name": "Brian Taylor",
+    "age": 1,
+    "address": {
+        "street": "Molly Corner",
+        "city": "Port Christytown",
+        "state": "Louisiana",
+        "zip": "07784"
+    },
+    "contact": {
+        "phone": "361-759-6108x6712",
+        "servicePhone": "800684522"
+    },
+    "birthday": "2024-27-06",
+    "ip": "128.50.124.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Suggest type six fish. Perhaps near far view deep pretty hot. Trouble already oil.\nRepresent edge wife wife conference build. Almost newspaper note.",
+        "bio": "Night four present.\nForce spring find price bring. Including force sea another. Program staff measure return wall style hot. Tell beyond building half discuss health soldier current."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
