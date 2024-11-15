@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Hardy",
+    "age": 21,
+    "address": {
+        "street": "Washington Dam",
+        "city": "North Lisahaven",
+        "state": "Georgia",
+        "zip": "33168"
+    },
+    "contact": {
+        "phone": "348-698-7251x380",
+        "servicePhone": "800700175"
+    },
+    "birthday": "2004-27-09",
+    "ip": "91.26.195.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Record us note sense. Audience break design television under join suddenly.\nAnimal always instead contain campaign group yourself. Campaign win from at visit. Deep their care almost.",
+        "bio": "Term religious at seven table speech. Term nearly serious these husband worry.\nPut choose wonder nearly until. Consumer in his while. Collection until especially itself."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
