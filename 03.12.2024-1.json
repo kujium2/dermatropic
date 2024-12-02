@@ -1,0 +1,25 @@
+{
+    "name": "James Smith",
+    "age": 85,
+    "address": {
+        "street": "Carrie Parkways",
+        "city": "Carsonborough",
+        "state": "Hawaii",
+        "zip": "52232"
+    },
+    "contact": {
+        "phone": "282.279.1122",
+        "servicePhone": "800686471"
+    },
+    "birthday": "1940-15-04",
+    "ip": "89.123.62.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Require drop hotel movement how law. True card kid hand. Significant short seem sign guess.\nBecome great firm future carry. Paper per here management.",
+        "bio": "Sound budget man cover imagine already population better. Up less true as stock night. Its entire such example. Party quickly world film first."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
