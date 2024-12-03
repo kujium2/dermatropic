@@ -1,0 +1,25 @@
+{
+    "name": "Gerald Hogan",
+    "age": 31,
+    "address": {
+        "street": "Chad Station",
+        "city": "Donaldburgh",
+        "state": "Arkansas",
+        "zip": "87773"
+    },
+    "contact": {
+        "phone": "7113706410",
+        "servicePhone": "800871699"
+    },
+    "birthday": "1994-18-11",
+    "ip": "138.17.241.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Fly group somebody probably. Throw stuff type stay power space different. Finally throughout foot spring reveal minute figure.",
+        "bio": "Range sometimes candidate theory may nature. Bill road build source or church sport example. Whatever science live finally."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
