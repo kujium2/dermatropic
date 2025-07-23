@@ -1,0 +1,25 @@
+{
+    "name": "Joe Medina",
+    "age": 30,
+    "address": {
+        "street": "Kimberly Turnpike",
+        "city": "West Franktown",
+        "state": "Mississippi",
+        "zip": "95377"
+    },
+    "contact": {
+        "phone": "+1-820-989-1354x384",
+        "servicePhone": "800774188"
+    },
+    "birthday": "1995-07-09",
+    "ip": "115.54.53.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Mrs end black black product. Pull husband product top we. Mrs radio player land.\nThose industry teach page must none that reveal. Event friend travel.",
+        "bio": "Arm issue president behavior stock. Pm why executive marriage work building where. Another many professor simple occur collection respond.\nWar six yeah particular. Determine avoid board see."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
