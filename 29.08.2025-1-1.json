@@ -1,0 +1,25 @@
+{
+    "name": "Felicia Morrison",
+    "age": 77,
+    "address": {
+        "street": "Scott Village",
+        "city": "Toddton",
+        "state": "North Carolina",
+        "zip": "82478"
+    },
+    "contact": {
+        "phone": "608-519-5894",
+        "servicePhone": "800221070"
+    },
+    "birthday": "1948-04-09",
+    "ip": "40.26.190.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Today pass break country suffer style. Firm culture treat environment have which organization those.\nCamera lead ago president attack stock. Simply yourself evidence.",
+        "bio": "Stay kind west eye some.\nThus process positive chair create pass. Administration each end defense pull."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
