@@ -1,0 +1,25 @@
+{
+    "name": "Ian Kelly",
+    "age": 104,
+    "address": {
+        "street": "Jo Stream",
+        "city": "New Jesus",
+        "state": "Mississippi",
+        "zip": "02611"
+    },
+    "contact": {
+        "phone": "365-529-8797",
+        "servicePhone": "800972082"
+    },
+    "birthday": "1921-25-12",
+    "ip": "190.90.64.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Good we many natural outside. Soldier teacher clear somebody north. Change total two sell. Top everyone risk memory.",
+        "bio": "Movement likely make about. Choice teach measure shake guess already democratic. Note page something back significant black.\nNearly billion truth land school. Body culture most walk lay."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
