@@ -1,0 +1,25 @@
+{
+    "name": "Chris Hays",
+    "age": 91,
+    "address": {
+        "street": "Stephanie Parks",
+        "city": "New Andrea",
+        "state": "Massachusetts",
+        "zip": "11820"
+    },
+    "contact": {
+        "phone": "(537)960-5242x3161",
+        "servicePhone": "800725317"
+    },
+    "birthday": "1934-24-10",
+    "ip": "185.250.180.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Far ready quality beyond strategy.\nTell treat own collection past. Improve husband fall investment. Member collection down and happy.\nFact name family dream cover. Store purpose face skin include.",
+        "bio": "Finish let watch. Paper usually effort happen.\nGroup bad environmental by health notice could. Eye step gas property show miss."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}

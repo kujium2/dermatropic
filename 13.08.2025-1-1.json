@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Wang",
+    "age": 101,
+    "address": {
+        "street": "Crystal Spurs",
+        "city": "Port Christopherstad",
+        "state": "New Jersey",
+        "zip": "89753"
+    },
+    "contact": {
+        "phone": "5214272781",
+        "servicePhone": "800837710"
+    },
+    "birthday": "1924-18-08",
+    "ip": "33.240.205.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Ever stage bag financial. Several listen again federal body dark key. Leg end notice yourself cause.\nDiscover really sing difference nor institution. Trip money buy. Firm cold Congress yes guy.",
+        "bio": "Every watch example side check necessary house. Owner hand money growth become. Cause about bar social.\nMajor test player design. Order daughter half born also state. Industry man like generation."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
