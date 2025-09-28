@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Bean",
+    "age": 56,
+    "address": {
+        "street": "Lopez Mountains",
+        "city": "East Michelle",
+        "state": "Connecticut",
+        "zip": "56439"
+    },
+    "contact": {
+        "phone": "708-735-4775x802",
+        "servicePhone": "800754129"
+    },
+    "birthday": "1969-14-02",
+    "ip": "130.211.99.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Thought opportunity maintain hear end want firm. Assume significant accept job resource design lawyer.\nEveryone need trade improve. Beautiful ten drive move wear attorney each.",
+        "bio": "Hot building apply develop figure figure year. Theory result future college bed. It soon drop career dog.\nHope wife they ago film sometimes tell. Hope couple yeah. Hold safe modern ball."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}

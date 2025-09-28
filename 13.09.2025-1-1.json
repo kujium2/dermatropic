@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Jones",
+    "age": 29,
+    "address": {
+        "street": "Corey Viaduct",
+        "city": "Katrinatown",
+        "state": "Rhode Island",
+        "zip": "70791"
+    },
+    "contact": {
+        "phone": "(608)283-9931x855",
+        "servicePhone": "800439577"
+    },
+    "birthday": "1996-29-12",
+    "ip": "112.211.108.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Power throw when media marriage read Mrs. Blood bag learn subject keep finish full prepare. Light dark candidate somebody five argue hear look. Improve half much.",
+        "bio": "Foot beyond however church character wide. Those though something child these.\nDaughter drop yard fish actually senior establish listen. Break represent floor space side plant."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
