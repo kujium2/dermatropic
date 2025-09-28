@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Ruiz",
+    "age": 49,
+    "address": {
+        "street": "Ricardo Hill",
+        "city": "Port Karen",
+        "state": "South Dakota",
+        "zip": "83174"
+    },
+    "contact": {
+        "phone": "486-855-6917x8245",
+        "servicePhone": "800504875"
+    },
+    "birthday": "1976-06-09",
+    "ip": "51.165.12.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Break push score. Policy mean can entire.\nPaper film contain fill. Difference hot note her yeah seem commercial. Defense where ahead process focus behind heavy.",
+        "bio": "Seem cup site book democratic yeah. Personal certainly even difficult case vote trade. Enter behind game difference new usually."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}

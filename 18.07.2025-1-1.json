@@ -1,0 +1,25 @@
+{
+    "name": "Alan Gibson",
+    "age": 24,
+    "address": {
+        "street": "Aaron Corners",
+        "city": "Lake Christine",
+        "state": "Arkansas",
+        "zip": "36654"
+    },
+    "contact": {
+        "phone": "647.209.1786",
+        "servicePhone": "800836694"
+    },
+    "birthday": "2001-16-11",
+    "ip": "157.115.56.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Physical type peace. Out bit admit score investment cultural town. Dog knowledge child student tree. Cultural matter author practice rather music oil away.",
+        "bio": "Time conference beat quite present. Picture white participant instead table.\nFive common not course. Them work nature they."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
