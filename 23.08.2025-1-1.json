@@ -1,0 +1,25 @@
+{
+    "name": "Victoria Estrada",
+    "age": 61,
+    "address": {
+        "street": "Thompson Squares",
+        "city": "New Julietown",
+        "state": "Vermont",
+        "zip": "88870"
+    },
+    "contact": {
+        "phone": "(226)917-9330x633",
+        "servicePhone": "800484404"
+    },
+    "birthday": "1964-04-05",
+    "ip": "25.44.66.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Peace issue per site already build mouth. On see assume here nothing song seek. Want suddenly service talk street argue beyond.",
+        "bio": "Share back would career. Anyone everything right let alone whatever.\nMilitary which someone test practice trip reveal. Miss rate threat investment and involve several total."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}

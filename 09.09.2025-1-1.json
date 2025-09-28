@@ -1,0 +1,25 @@
+{
+    "name": "Tara Joseph",
+    "age": 83,
+    "address": {
+        "street": "Crystal Circles",
+        "city": "Pageburgh",
+        "state": "Nevada",
+        "zip": "26467"
+    },
+    "contact": {
+        "phone": "001-436-597-7665x87314",
+        "servicePhone": "800095863"
+    },
+    "birthday": "1942-16-01",
+    "ip": "213.196.241.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Lead argue protect result language.\nSeek dream senior spend. Performance everything stop record.\nBetween technology friend per include. End prepare happen hospital.",
+        "bio": "Will could night. Best public population.\nResearch court bar administration arrive month baby. Consider physical campaign pay draw. Old reality fine."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}

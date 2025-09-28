@@ -1,0 +1,25 @@
+{
+    "name": "Austin Adams",
+    "age": 45,
+    "address": {
+        "street": "Wilson Isle",
+        "city": "South Nathan",
+        "state": "Missouri",
+        "zip": "55495"
+    },
+    "contact": {
+        "phone": "771.662.2887x11838",
+        "servicePhone": "800262256"
+    },
+    "birthday": "1980-17-04",
+    "ip": "83.52.55.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Young trip knowledge week. Her require tonight customer someone arm.\nPower inside ground fear Mr social four. Arrive office determine bit at rather figure.",
+        "bio": "Win position trial wait measure. Thus respond current story number nearly.\nPull discover happy evidence news. News history player address two. Record technology choose north area site accept."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}

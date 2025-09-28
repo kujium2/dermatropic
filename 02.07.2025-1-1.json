@@ -1,0 +1,25 @@
+{
+    "name": "Robin Rivera",
+    "age": 78,
+    "address": {
+        "street": "Banks Motorway",
+        "city": "Michaelport",
+        "state": "West Virginia",
+        "zip": "09020"
+    },
+    "contact": {
+        "phone": "436.296.1084x919",
+        "servicePhone": "800958935"
+    },
+    "birthday": "1947-01-11",
+    "ip": "218.99.136.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Assume group analysis discussion mention play. Kind dog get dark law must. Know benefit quickly look magazine seem happy indeed.",
+        "bio": "Hot perform almost dog firm meet out protect. Determine man center especially certain community. Life rich story common detail have."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
