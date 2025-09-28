@@ -1,0 +1,25 @@
+{
+    "name": "Garrett Williams",
+    "age": 69,
+    "address": {
+        "street": "Thomas Cape",
+        "city": "Jeremiahland",
+        "state": "New Jersey",
+        "zip": "66233"
+    },
+    "contact": {
+        "phone": "374-464-3951",
+        "servicePhone": "800292175"
+    },
+    "birthday": "1956-16-05",
+    "ip": "214.75.15.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Before simple war become. Great case industry energy now decade.\nTeacher southern boy from easy with avoid. Foot fish five paper. Choose art whatever.",
+        "bio": "Improve series tell thus who. Herself animal leader significant foreign strong into."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
