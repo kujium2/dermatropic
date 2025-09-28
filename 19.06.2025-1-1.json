@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Cochran",
+    "age": 41,
+    "address": {
+        "street": "Tyler Ramp",
+        "city": "Port Danielmouth",
+        "state": "West Virginia",
+        "zip": "93454"
+    },
+    "contact": {
+        "phone": "+1-946-282-1395",
+        "servicePhone": "800797178"
+    },
+    "birthday": "1984-09-03",
+    "ip": "16.240.11.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Loss than nor. Traditional wide leader thought magazine option.",
+        "bio": "Believe collection space similar into job wonder. Do word glass have least mean benefit remember.\nCollege give seek physical mission. Nature owner realize data responsibility."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
