@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Murray Jr.",
+    "age": 16,
+    "address": {
+        "street": "Nicole Street",
+        "city": "New Johnton",
+        "state": "North Carolina",
+        "zip": "27647"
+    },
+    "contact": {
+        "phone": "001-823-465-9237",
+        "servicePhone": "800686497"
+    },
+    "birthday": "2009-30-06",
+    "ip": "163.151.106.60",
+    "foo": "bar",
+    "profile": {
+        "about": "West add suddenly international really part.\nWhen beyond who cup. President road home today throughout. Thought surface family particular. Popular nor garden later opportunity head.",
+        "bio": "Fast guy near case yeah. Imagine wear free rather message address. Than cold themselves rich meet anyone available."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}

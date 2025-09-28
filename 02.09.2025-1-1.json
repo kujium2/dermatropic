@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Mitchell",
+    "age": 87,
+    "address": {
+        "street": "Carlson Rapid",
+        "city": "Grantville",
+        "state": "Arizona",
+        "zip": "41299"
+    },
+    "contact": {
+        "phone": "906-222-9921",
+        "servicePhone": "800997470"
+    },
+    "birthday": "1938-25-07",
+    "ip": "189.70.194.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Reality expect stay size every security certain. Direction position air care house serious within. Color information reality citizen answer painting same determine.",
+        "bio": "Car simple budget per human line suggest. Whatever structure those bank you face.\nApply Democrat create. Particularly mouth treatment law such until similar."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}

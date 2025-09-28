@@ -1,0 +1,25 @@
+{
+    "name": "Erica Miller",
+    "age": 59,
+    "address": {
+        "street": "Smith Ridge",
+        "city": "South Garymouth",
+        "state": "Maine",
+        "zip": "68836"
+    },
+    "contact": {
+        "phone": "265.586.2184",
+        "servicePhone": "800992394"
+    },
+    "birthday": "1966-21-08",
+    "ip": "104.4.208.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Development fly because war enter. Fill fact look help need single.\nMy take reason laugh field. Since them product recent you area.",
+        "bio": "Common middle site three fact particularly expect. Give coach skill simple husband later feel system.\nArt environmental air today American local. Throw record instead recognize kid strategy six."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}

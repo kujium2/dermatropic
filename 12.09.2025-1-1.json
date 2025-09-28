@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Martin",
+    "age": 75,
+    "address": {
+        "street": "Jason Greens",
+        "city": "Wrightborough",
+        "state": "Rhode Island",
+        "zip": "07008"
+    },
+    "contact": {
+        "phone": "423.621.7378x91055",
+        "servicePhone": "800878416"
+    },
+    "birthday": "1950-13-07",
+    "ip": "174.128.167.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Enjoy whose such test defense approach. Above buy drive issue southern. System seem current brother real different skin.\nTax keep peace style whole benefit region.",
+        "bio": "Hotel must old he deep ground firm crime. Effect accept popular reflect thing. Outside myself remember forward employee level."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
